@@ -1,19 +1,27 @@
-# Darlo Support
+# Darlo support
 
-Support, feedback, and policies for **Darlo**, an iPhone app that puts quick add and a clean agenda on top of Apple Calendar.
+Darlo is an iPhone app that adds quick add and a clean agenda on top of Apple Calendar. You can get help and read the privacy policy here.
 
-- **Get help or suggest something:** [open an issue](https://github.com/ntwkrgr/darlo-support/issues)
-- **Privacy policy:** [PRIVACY.md](PRIVACY.md)
+- [Open an issue](https://github.com/ntwkrgr/darlo-support/issues) to get help or suggest something.
+- Read the [privacy policy](PRIVACY.md).
 
-Current version: **1.0**
+Current version: 1.0
 
 ## Common questions
 
-**Darlo shows no events.** Open the iPhone's **Settings** app, find Darlo, and ensure Calendars is set to full access. Then check **Settings → Calendars** inside Darlo for hidden calendars.
+### Darlo shows no events
 
-**There's no weather.** Weather needs location access. You can turn it on for Darlo in the iPhone's **Settings** app.
+1. Open the iPhone's **Settings** app and find Darlo.
+2. Set Calendars to full access.
+3. In Darlo, open **Settings → Calendars** and check for hidden calendars.
 
-**Quick add can't read my line.** The line needs a day or a time, for example `Lunch with Sam tomorrow noon`.
+### There is no weather
+
+Darlo needs location access to show weather. You can turn it on for Darlo in the iPhone's **Settings** app.
+
+### Quick add can't read my line
+
+The line needs a day or a time. For example, type `Lunch with Sam tomorrow noon`.
 
 ## Quick add shortcuts
 
@@ -24,6 +32,6 @@ Current version: **1.0**
 | `!tentative` | Shows the time as tentative |
 | `!ooo` | Shows the time as out of office |
 
-## Reporting a problem
+## Report a problem
 
 Include your iPhone model, iOS version, and Darlo version. Issues here are public, so please leave out personal calendar details.
